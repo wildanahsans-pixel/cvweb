@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wildan Ahsan Sakha — Portfolio</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        * { transition: background-color 0.4s ease, border-color 0.4s ease, text-color 0.4s ease; }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800 dark:bg-stone-950 dark:text-stone-200 font-sans tracking-wide">
+
+    <nav class="bg-stone-50/80 dark:bg-stone-950/80 backdrop-blur-md sticky top-0 z-50 border-b border-stone-200/40 dark:border-stone-900/40">
+        <div class="max-w-5xl mx-auto px-6 py-6 flex justify-between items-center">
+            <a href="#" class="font-serif italic text-2xl tracking-widest text-stone-900 dark:text-white hover:opacity-70 transition">W.A.S</a>
+            
+            <div class="flex items-center gap-8">
+                <div class="hidden md:flex space-x-8 text-xs font-medium uppercase tracking-widest">
+                    <a href="#about" class="hover:text-amber-600 dark:hover:text-amber-400 transition">Tentang</a>
+                    <a href="#education" class="hover:text-amber-600 dark:hover:text-amber-400 transition">Edukasi</a>
+                    <a href="#portfolio" class="hover:text-amber-600 dark:hover:text-amber-400 transition">Pengalaman & Proyek</a>
+                    <a href="#contact" class="hover:text-amber-600 dark:hover:text-amber-400 transition">Kontak</a>
+                </div>
+
+                <button id="theme-toggle" class="p-1.5 rounded-full border border-stone-300 dark:border-stone-800 hover:border-amber-500 dark:hover:border-amber-400 transition" aria-label="Toggle Theme">
+                    <svg id="theme-toggle-dark-icon" class="w-4 h-4 hidden text-stone-800" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+                    <svg id="theme-toggle-light-icon" class="w-4 h-4 hidden text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464a1 1 0 101.414-1.414l-.707-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 100 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <header id="about" class="max-w-5xl mx-auto px-6 py-24 md:py-32 grid md:grid-cols-3 gap-12 items-center">
+        <div class="md:col-span-2 space-y-6">
+            <span class="text-xs font-bold uppercase tracking-[0.3em] text-amber-600 dark:text-amber-400">Information Systems Student</span>
+            
+            <h1 class="font-sans text-4xl md:text-5xl font-extrabold tracking-tight text-stone-900 dark:text-white uppercase">
+                Wildan Ahsan Sakha
+            </h1>
+            
+            <p class="text-stone-600 dark:text-stone-400 max-w-lg text-sm font-light leading-relaxed">
+                Mahasiswa Sistem Informasi Universitas Brawijaya dengan minat mendalam di bidang Data Science dan Data Analytics. Memadukan logika pemrograman Python & SQL dengan kompetensi manajemen organisasi yang adaptif.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs font-medium tracking-wider text-stone-500 dark:text-stone-400 pt-4 border-t border-stone-200/60 dark:border-stone-900/60">
+                <a href="mailto:wildanahsansakha8@gmail.com" class="hover:text-amber-600 dark:hover:text-amber-400 transition">
+                    wildanahsansakha8@gmail.com
+                </a>
+                <span class="text-stone-300 dark:text-stone-800 hidden sm:inline">|</span>
+                <a href="tel:+6287762515183" class="hover:text-amber-600 dark:hover:text-amber-400 transition">
+                    +62-877-6251-5183
+                </a>
+                <span class="text-stone-300 dark:text-stone-800 hidden sm:inline">|</span>
+                <a href="https://www.linkedin.com/in/wildan-ahsan-sakha" target="_blank" class="hover:text-amber-600 dark:hover:text-amber-400 transition">
+                    LinkedIn
+                </a>
+                <span class="text-stone-300 dark:text-stone-800 hidden sm:inline">|</span>
+                <a href="https://github.com/wildanas08" target="_blank" class="hover:text-amber-600 dark:hover:text-amber-400 transition">
+                    GitHub
+                </a>
+            </div>
+
+            <div class="flex flex-wrap gap-2 pt-2">
+                <span class="text-[10px] font-mono border border-stone-300 dark:border-stone-800 px-2.5 py-1 rounded-full text-stone-500">Python</span>
+                <span class="text-[10px] font-mono border border-stone-300 dark:border-stone-800 px-2.5 py-1 rounded-full text-stone-500">SQL</span>
+                <span class="text-[10px] font-mono border border-stone-300 dark:border-stone-800 px-2.5 py-1 rounded-full text-stone-500">JavaScript</span>
+                <span class="text-[10px] font-mono border border-stone-300 dark:border-stone-800 px-2.5 py-1 rounded-full text-stone-500">UI/UX Design</span>
+            </div>
+        </div>
+        
+        <div class="flex justify-center md:justify-end">
+            <div class="relative w-56 h-72 border border-stone-300 dark:border-stone-800 p-3 group hover:border-amber-500 dark:hover:border-amber-400 transition duration-500">
+                <div class="w-full h-full bg-stone-200 dark:bg-stone-900 flex items-center justify-center text-xs tracking-widest text-stone-400 uppercase font-light">
+                    [ Foto Wildan ]
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="education" class="max-w-5xl mx-auto px-6 py-20 border-t border-stone-200/60 dark:border-stone-900/60 grid md:grid-cols-3 gap-8">
+        <div>
+            <h2 class="font-serif text-3xl text-stone-900 dark:text-white mb-2">Riwayat<br><span class="italic text-stone-500">Pendidikan</span></h2>
+        </div>
+        <div class="md:col-span-2">
+            <div class="pb-6 group">
+                <div class="flex justify-between items-start">
+                    <h3 class="text-lg font-medium text-stone-900 dark:text-white group-hover:text-amber-600 dark:group-hover:text-amber-400 transition">S1 Sistem Informasi</h3>
+                    <span class="text-xs font-mono text-stone-400 pt-1">2024 — 2028 (Expected)</span>
+                </div>
+                <p class="text-sm text-stone-500 mt-1 font-light">Universitas Brawijaya, Malang</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="max-w-5xl mx-auto px-6 py-20 border-t border-stone-200/60 dark:border-stone-900/60">
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-6 mb-16">
+            <div>
+                <h2 class="font-serif text-3xl text-stone-900 dark:text-white">Rekam Jejak<br><span class="italic text-stone-500">& Portofolio</span></h2>
+            </div>
+            
+            <div class="flex space-x-6 text-xs uppercase tracking-widest font-medium border-b border-stone-200 dark:border-stone-900 pb-2 w-full md:w-auto">
+                <button onclick="filterProjects('all')" class="filter-btn text-amber-600 dark:text-amber-400 border-b border-amber-600 dark:border-amber-400 pb-2 -mb-[9px] z-10">Semua</button>
+                <button onclick="filterProjects('tech')" class="filter-btn text-stone-400 hover:text-stone-900 dark:hover:text-white pb-2 transition">Data & Tech</button>
+                <button onclick="filterProjects('leadership')" class="filter-btn text-stone-400 hover:text-stone-900 dark:hover:text-white pb-2 transition">Leadership & Organisasi</button>
+            </div>
+        </div>
+        
+        <div class="grid md:grid-cols-2 gap-12">
+            
+            <div class="project-card space-y-3 group" data-category="tech">
+                <div class="aspect-[16/9] bg-stone-100 dark:bg-stone-900 border border-stone-200/40 dark:border-stone-900/40 flex items-center justify-center text-stone-400 text-xs tracking-widest uppercase font-light">
+                    [ Data Automation Workflow ]
+                </div>
+                <div class="flex justify-between items-baseline pt-1">
+                    <h3 class="font-serif text-lg text-stone-900 dark:text-white">Data Automation Operations</h3>
+                    <span class="text-[9px] font-bold uppercase tracking-widest text-amber-600 dark:text-amber-400">Tech</span>
+                </div>
+                <p class="text-xs text-stone-500 dark:text-stone-400 font-light leading-relaxed">Merancang alur otomatisasi sederhana untuk memangkas proses input data manual, pembersihan data, serta penyusunan laporan operasional secara efisien.</p>
+            </div>
+
+            <div class="project-card space-y-3 group" data-category="tech">
+                <div class="aspect-[16/9] bg-stone-100 dark:bg-stone-900 border border-stone-200/40 dark:border-stone-900/40 flex items-center justify-center text-stone-400 text-xs tracking-widest uppercase font-light">
+                    [ Dummy Data Entry & Analytics ]
+                </div>
+                <div class="flex justify-between items-baseline pt-1">
+                    <h3 class="font-serif text-lg text-stone-900 dark:text-white">Dummy Data Analytics</h3>
+                    <span class="text-[9px] font-bold uppercase tracking-widest text-amber-600 dark:text-amber-400">Tech</span>
+                </div>
+                <p class="text-xs text-stone-500 dark:text-stone-400 font-light leading-relaxed">Membangun dataset terstruktur dari data mentah acak, melakukan standardisasi format, eliminasi duplikasi, serta visualisasi via pivot tables.</p>
+            </div>
+
+            <div class="project-card space-y-3 group" data-category="tech">
+                <div class="aspect-[16/9] bg-stone-100 dark:bg-stone-900 border border-stone-200/40 dark:border-stone-900/40 flex items-center justify-center text-stone-400 text-xs tracking-widest uppercase font-light">
+                    [ Simple POS Cashier Logic ]
+                </div>
+                <div class="flex justify-between items-baseline pt-1">
+                    <h3 class="font-serif text-lg text-stone-900 dark:text-white">JavaScript Cashier Application</h3>
+                    <span class="text-[9px] font-bold uppercase tracking-widest text-amber-600 dark:text-amber-400">Tech</span>
+                </div>
+                <p class="text-xs text-stone-500 dark:text-stone-400 font-light leading-relaxed">Pengembangan aplikasi kasir POS berbasis JavaScript statis untuk kalkulasi harga item, diskon, dan logika total pembayaran bisnis nyata.</p>
+            </div>
+
+            <div class="project-card space-y-3 group" data-category="leadership">
+                <div class="aspect-[16/9] bg-stone-100 dark:bg-stone-900 border border-stone-200/40 dark:border-stone-900/40 flex items-center justify-center text-stone-400 text-xs tracking-widest uppercase font-light">
+                    [ Studi Banding Internal ]
+                </div>
+                <div class="flex justify-between items-baseline pt-1">
+                    <h3 class="font-serif text-lg text-stone-900 dark:text-white">Ketua Pelaksana — Jeli Internal</h3>
+                    <span class="text-[9px] font-bold uppercase tracking-widest text-stone-400 dark:text-stone-500">Leadership</span>
+                </div>
+                <p class="text-xs text-stone-500 dark:text-stone-400 font-light leading-relaxed">Memimpin perencanaan strategis, manajemen tim, dan koordinasi eksekusi program studi banding internal komparatif.</p>
+            </div>
+
+            <div class="project-card space-y-3 group" data-category="leadership">
+                <div class="aspect-[16/9] bg-stone-100 dark:bg-stone-900 border border-stone-200/40 dark:border-stone-900/40 flex items-center justify-center text-stone-400 text-xs tracking-widest uppercase font-light">
+                    [ Proker IT RKIM ]
+                </div>
+                <div class="flex justify-between items-baseline pt-1">
+                    <h3 class="font-serif text-lg text-stone-900 dark:text-white">Sekretaris Proker IT — RKIM</h3>
+                    <span class="text-[9px] font-bold uppercase tracking-widest text-stone-400 dark:text-stone-500">Leadership</span>
+                </div>
+                <p class="text-xs text-stone-500 dark:text-stone-400 font-light leading-relaxed">Bertanggung jawab atas administrasi taktis, penyusunan proposal legal, korespondensi korporat eksternal, dan manajemen arsip program kerja IT.</p>
+            </div>
+
+            <div class="project-card space-y-3 group" data-category="leadership">
+                <div class="aspect-[16/9] bg-stone-100 dark:bg-stone-900 border border-stone-200/40 dark:border-stone-900/40 flex items-center justify-center text-stone-400 text-xs tracking-widest uppercase font-light">
+                    [ Bincang Bincang Skripsi ]
+                </div>
+                <div class="flex justify-between items-baseline pt-1">
+                    <h3 class="font-serif text-lg text-stone-900 dark:text-white">Ketua Divisi Acara — Bincang Skripsi</h3>
+                    <span class="text-[9px] font-bold uppercase tracking-widest text-stone-400 dark:text-stone-500">Leadership</span>
+                </div>
+                <p class="text-xs text-stone-500 dark:text-stone-400 font-light leading-relaxed">Menyusun rundown struktural, mengoordinasi pemateri akademik, serta memimpin tim divisi dalam mengeksekusi alur acara edukatif mahasiswa tingkat akhir.</p>
+            </div>
+
+            <div class="project-card space-y-3 group" data-category="leadership">
+                <div class="aspect-[16/9] bg-stone-100 dark:bg-stone-900 border border-stone-200/40 dark:border-stone-900/40 flex items-center justify-center text-stone-400 text-xs tracking-widest uppercase font-light">
+                    [ Startup Academy Awarding ]
+                </div>
+                <div class="flex justify-between items-baseline pt-1">
+                    <h3 class="font-serif text-lg text-stone-900 dark:text-white">1st Runner-Up — Startup Academy</h3>
+                    <span class="text-[9px] font-bold uppercase tracking-widest text-stone-400 dark:text-stone-500">Award</span>
+                </div>
+                <p class="text-xs text-stone-500 dark:text-stone-400 font-light leading-relaxed">Meraih predikat 1st Runner-Up (Honorable Mention) pada kategori Entrepreneurship di tingkat fakultas selaku Team Leader proyek kelompok.</p>
+            </div>
+
+            <div class="project-card space-y-3 group" data-category="leadership">
+                <div class="aspect-[16/9] bg-stone-100 dark:bg-stone-900 border border-stone-200/40 dark:border-stone-900/40 flex items-center justify-center text-stone-400 text-xs tracking-widest uppercase font-light">
+                    [ ASCEND 3.0 Event ]
+                </div>
+                <div class="flex justify-between items-baseline pt-1">
+                    <h3 class="font-serif text-lg text-stone-900 dark:text-white">Master of Ceremony — ASCEND 3.0</h3>
+                    <span class="text-[9px] font-bold uppercase tracking-widest text-stone-400 dark:text-stone-500">Public Speaking</span>
+                </div>
+                <p class="text-xs text-stone-500 dark:text-stone-400 font-light leading-relaxed">Dipercaya menjadi pemandu jalannya acara utama (MC) formal pada pergelaran ASCEND 3.0, mengelola dinamika panggung dan audiens.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="max-w-5xl mx-auto px-6 py-20 border-t border-stone-200/60 dark:border-stone-900/60 grid md:grid-cols-3 gap-12">
+        <div>
+            <h2 class="font-serif text-3xl text-stone-900 dark:text-white">Mari<br><span class="italic text-stone-500">Terhubung</span></h2>
+            <p class="text-xs text-stone-400 mt-4 leading-relaxed tracking-wider">Terbuka untuk diskusi proyek analisis data, riset IT, maupun peluang kolaborasi kepanitiaan formal.</p>
+        </div>
+        <div class="md:col-span-2">
+            <form action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST" class="space-y-8">
+                <div class="relative border-b border-stone-300 dark:border-stone-800 focus-within:border-amber-500 dark:focus-within:border-amber-400 transition duration-300 py-1">
+                    <input type="text" name="name" placeholder="NAMA LENGKAP" required class="w-full bg-transparent outline-none text-xs tracking-widest text-stone-900 dark:text-white placeholder-stone-400">
+                </div>
+                <div class="relative border-b border-stone-300 dark:border-stone-800 focus-within:border-amber-500 dark:focus-within:border-amber-400 transition duration-300 py-1">
+                    <input type="email" name="email" value="wildanahsansakha8@gmail.com" readonly required class="w-full bg-transparent outline-none text-xs tracking-widest text-stone-500 dark:text-stone-400 cursor-not-allowed">
+                </div>
+                <div class="relative border-b border-stone-300 dark:border-stone-800 focus-within:border-amber-500 dark:focus-within:border-amber-400 transition duration-300 py-1">
+                    <textarea name="message" rows="3" placeholder="PESAN ANDA" required class="w-full bg-transparent outline-none text-xs tracking-widest text-stone-900 dark:text-white placeholder-stone-400 resize-none"></textarea>
+                </div>
+                <div class="pt-4">
+                    <button type="submit" class="text-xs uppercase tracking-[0.2em] font-semibold text-stone-900 dark:text-white border border-stone-900 dark:white px-8 py-3.5 hover:bg-stone-900 hover:text-white dark:hover:bg-white dark:hover:text-stone-950 transition duration-300">
+                        Kirim Pesan
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="max-w-5xl mx-auto px-6 py-12 border-t border-stone-200/40 dark:border-stone-900/40 flex flex-col sm:flex-row justify-between items-center gap-4 text-[10px] uppercase tracking-widest text-stone-400">
+        <p>© 2026 Wildan Ahsan Sakha. All Rights Reserved.</p>
+        <p>Tugas Desain Antarmuka Pengguna & UX</p>
+    </footer>
+
+    <script>
+        // --- DARK MODE LOGIC ---
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const darkIcon = document.getElementById('theme-toggle-dark-icon');
+        const lightIcon = document.getElementById('theme-toggle-light-icon');
+
+        if (localStorage.getItem('color-theme') === 'dark' || (!('color-theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+            lightIcon.classList.remove('hidden');
+        } else {
+            document.documentElement.classList.remove('dark');
+            darkIcon.classList.remove('hidden');
+        }
+
+        themeToggleBtn.addEventListener('click', function() {
+            darkIcon.classList.toggle('hidden');
+            lightIcon.classList.toggle('hidden');
+
+            if (document.documentElement.classList.contains('dark')) {
+                document.documentElement.classList.remove('dark');
+                localStorage.setItem('color-theme', 'light');
+            } else {
+                document.documentElement.classList.add('dark');
+                localStorage.setItem('color-theme', 'dark');
+            }
+        });
+
+        // --- LUXURY FILTER LOGIC ---
+        function filterProjects(category) {
+            const cards = document.querySelectorAll('.project-card');
+            const buttons = document.querySelectorAll('.filter-btn');
+
+            buttons.forEach(btn => {
+                btn.classList.remove('text-amber-600', 'dark:text-amber-400', 'border-b', 'border-amber-600', 'dark:border-amber-400');
+                btn.classList.add('text-stone-400');
+            });
+            
+            event.currentTarget.classList.add('text-amber-600', 'dark:text-amber-400', 'border-b', 'border-amber-600', 'dark:border-amber-400');
+            event.currentTarget.classList.remove('text-stone-400');
+
+            cards.forEach(card => {
+                if (category === 'all' || card.getAttribute('data-category') === category) {
+                    card.style.opacity = '0';
+                    card.style.display = 'block';
+                    setTimeout(() => { card.style.opacity = '1'; }, 50);
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>
